@@ -1,0 +1,15 @@
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\bin\Debug\net10.0\Ejercicios3.exe
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\bin\Debug\net10.0\Ejercicios3.deps.json
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\bin\Debug\net10.0\Ejercicios3.runtimeconfig.json
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\bin\Debug\net10.0\Ejercicios3.dll
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\bin\Debug\net10.0\Ejercicios3.pdb
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.AssemblyInfoInputs.cache
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.AssemblyInfo.cs
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.csproj.CoreCompileInputs.cache
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.sourcelink.json
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.dll
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\refint\Ejercicios3.dll
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.pdb
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\Ejercicios3.genruntimeconfig.cache
+C:\Users\Mari 1\Desktop\PracticaFunciones\Ejercicios3\obj\Debug\net10.0\ref\Ejercicios3.dll
